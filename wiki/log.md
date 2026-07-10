@@ -1,3 +1,13 @@
+## 2026-07-25 10:00
+- **Ingested** `量化交易101_v2_4.pdf` — a comprehensive quant trading course (S.L., 44 slides).
+  - Created source summary `sources/quant_trading_101_v2_4` covering data, factor engineering, agentic era, portfolio optimization, and risk.
+  - Built out the [[Quantitative Trading]] topic page with fundamentals, Grinold's law, pipeline, and comparisons.
+  - Added new concept pages: [[Alpha and Beta]], [[Factor Evaluation]], [[Portfolio Optimization]], [[Risk Model (Quant)]], and [[Agentic Quant Research]].
+  - Added entity pages: [[Polars]], [[cvxpy]], [[MOSEK]].
+- Cross‑linked new pages with existing quant workflow and factor model pages, reinforcing the synthesis.
+- Updated index and log.
+
+
 ## 2026-07-24 21:00
 - **Massive ingestion** of 40+ new raw sources into the wiki.
   - Eight UCB TSA lecture summaries (sources/TSA_Lecture1–8) covering time series fundamentals through advanced forecasting.

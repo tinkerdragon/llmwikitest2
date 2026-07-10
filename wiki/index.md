@@ -1,10 +1,11 @@
 ---
 tags: [index]
-date: 2026-07-24
+date: 2026-07-25
 ---
 # Wiki Index
 
 ## Sources
+- [[sources/quant_trading_101_v2_4|Quant Trading 101 v2.4]]: Comprehensive quant pipeline: data, factors, optimization, risk, Agent era.
 - [[sources/course1_agent_harness|课程1：Agent Harness环境搭建]]: 介绍AI Harness、工具栈、环境配置与知识库分层。
 - [[sources/course2_ai_driven_learning|课程2：AI驱动的学习流程]]: AI辅助学习痛点、Prompt工程、幻觉应对、Harness约束。
 - [[sources/course3_cta_quant_research|课程3：CTA量化投研]]: 事件驱动回测、CTA策略模板、趋势信号、出场逻辑。
@@ -100,6 +101,11 @@ date: 2026-07-24
 - [[Forecast Ensembling]]: 预测集成（平均/堆叠/在线学习）。
 - [[Calibration (Forecasting)]]: 预测校准（PIT/分位数跟踪）。
 - [[Quantile Tracking]]: 在线分位数调整算法。
+- [[Alpha and Beta]]: 系统风险（β）与超额收益（α）的分解，Grinold基本定律。
+- [[Factor Evaluation]]: IC, ICIR, quantile analysis, 多重检验，换手与容量。
+- [[Portfolio Optimization]]: 均值-方差优化、有效前沿、切点组合，约束与成本。
+- [[Risk Model (Quant)]]: Barra框架、协方差估计（样本、EWMA、收缩），风险与Alpha因子区别。
+- [[Agentic Quant Research]]: LLM作为另类数据引擎、Agent研究流水线、陷阱与纪律。
 
 ## Entities
 - [[陈晓优]]: 课程讲师，VeighNa创始人。
@@ -129,8 +135,11 @@ date: 2026-07-24
 - [[YOLO]]: 实时目标检测模型。
 - [[PyMC]]: 贝叶斯概率编程库。
 - [[VeighNa_supplements]]: VeighNa生态扩展工具页。
+- [[Polars]]: 高性能列式DataFrame库，替代pandas用于因子工程。
+- [[cvxpy]]: 凸优化建模库，用于组合优化。
+- [[MOSEK]]: 高性能商业优化求解器。
 
 ## Topics
-- [[Quantitative Trading]]: 量化交易概述（后续补充）。
+- [[Quantitative Trading]]: 量化交易全面概述：原理、管线、因子模型、组合优化、Agent时代。
 - [[Backtesting]]: 回测方法论（事件驱动vs向量化）。
 - [[Time Series Analysis]]: 时间序列分析方法合集。
