@@ -1,50 +1,60 @@
+---
+tags: [index]
+---
 # Wiki 索引
 
-本索引列出当前知识库中所有页面，按类别分组，附简短描述。
+- [[AI Harness|concepts/AI_Harness]] – 为大模型提供工具、技能与知识的约束环境
+- [[Agent Memory System|concepts/Agent_Memory_System]] – 会话/流水/指令/知识四层记忆体系
+- [[LLM Wiki|concepts/LLM_Wiki]] – LLM 维护的持续成长结构化知识库
+- [[AI Hallucination|concepts/AI_Hallucination]] – 大模型编造事实、代码陷阱等幻觉现象
+- [[Reflection Mechanism|concepts/Reflection_Mechanism]] – 自我反思、多模型互证、外部反馈
+- [[Human in Loop|concepts/Human_in_Loop]] – 人的胶水层（可替代）与决策层（不可替代）
+- [[CTA Strategy|concepts/CTA_Strategy]] – 基于 VeighNa 的时序策略模板与开发逻辑
+- [[Event-driven Backtesting|concepts/Event_driven_Backtesting]] – 事件驱动回测原理，避免未来函数
+- [[BarGenerator|concepts/BarGenerator]] – K线合成器，tick→1min→任意周期
+- [[ArrayManager|concepts/ArrayManager]] – K线缓存容器与快速指标计算
+- [[Trend Following|concepts/Trend_Following]] – 趋势跟踪信号（均线、震荡指标）
+- [[Trend Breakout|concepts/Trend_Breakout]] – 趋势突破信号（通道、形态）
+- [[Moving Averages|concepts/Moving_Averages]] – 多种移动均线类型（SMA/EMA/...）
+- [[Multi-factor|concepts/Multi_factor]] – 多因子选股从传统到 ML 的演进
+- [[Alpha|concepts/Alpha]] – 超额收益概念与指数增强/市场中性策略
+- [[AlphaDataset|concepts/AlphaDataset]] – vnpy.alpha 数据集模板，特征/标签/处理器
+- [[AlphaModel|concepts/AlphaModel]] – ML 模型训练、评估与预测信号生成
+- [[AlphaStrategy|concepts/AlphaStrategy]] – 截面策略模板，动态调仓与交易执行
+- [[BacktestingEngine|concepts/BacktestingEngine]] – 事件驱动回测引擎，查询信号与撮合
+- [[Factor|concepts/Factor]] – 解释收益率的变量，ML 预测输入
+- [[Feature Engineering|concepts/Feature_Engineering]] – 表达式/Polars 因子计算、归一化与处理器
+- [[Label (ML)|concepts/Label_ML]] – 监督学习预测标签定义（未来收益）
+- [[Function Call|concepts/Function_Call]] – 模型调用外部工具的机制
+- [[ReAct|concepts/ReAct]] – 推理-行动循环，Agent 多步任务执行
+- [[Skill vs Harness|concepts/Skill_vs_Harness]] – 无状态 Skill 与持久化 Harness 的对比
+- [[Quant Research Pipeline|concepts/Quant_Research_Pipeline]] – 灵感→数据→回测→优化→报告全流程
+- [[Performance Metrics|concepts/Performance_Metrics]] – 年化收益、回撤、夏普等评估体系
+- [[Position Sizing|concepts/Position_Sizing]] – 动态仓位控制（ATR 反比例等）
+- [[Trade Execution|concepts/Trade_Execution]] – 算法服务/文件扫单/自建系统执行方式
+- [[Stop Loss/Take Profit|concepts/Stop_Loss_Take_Profit]] – 止损止盈与出场逻辑
+- [[Auto Researcher|concepts/Auto_Researcher]] – 自动解析研报、挖掘评估因子流水线
+- [[AlphaLab|concepts/AlphaLab]] – 投研数据管理与流程服务模块
 
-## 课程资料
-- [[course1-agent-harness|课程1：AI Harness 环境搭建]] – 技术栈安装、LLM Wiki 初始化、Git 规范
-- [[course2-ai-driven-learning|课程2：AI 驱动的学习流程]] – 反思机制、幻觉应对、双均线开发
-- [[course3-cta-quant-research|课程3：CTA 时序策略投研]] – 事件驱动回测、CTA 策略完整流程
-- [[course4-multi-factor-quant-lab|课程4：多因子 Quant Lab]] – vnpy.alpha、截面选股、ML 模型
-- [[course5-automated-strategy-factory|课程5：自动化量化策略工厂]] – Hermes Agent、Harness 工程、7x24 工厂
+## 源文件摘要
+- [[course_1_agent_harness|sources/course_1_agent_harness]] – 量化投研 AI Harness 环境搭建
+- [[course_2_ai_learning_flow|sources/course_2_ai_learning_flow]] – AI Agent 驱动的量化学习流程
+- [[course_3_cta_quant_research|sources/course_3_cta_quant_research]] – 结合 Vibe Coding 掌握 CTA 时序策略投研
+- [[course_4_multifactor_quant_lab|sources/course_4_multifactor_quant_lab]] – 多因子 Quant Lab
+- [[course_5_auto_quant_factory|sources/course_5_auto_quant_factory]] – 自动化量化策略工厂
 
-## 核心概念
-- [[AI Harness]] – 广义与狭义定义，在量化中的应用
-- [[LLM Wiki]] – Andrej Karpathy 理念，知识库三层结构
-- [[Agent 记忆体系]] – 四层记忆模型及 Hermes 内建记忆
-- [[Reflection 反思机制]] – 多轮自省、模型互证、外部反馈
-- [[大模型幻觉|Hallucination 大模型幻觉]] – 四种形式与应对
-- [[CTA 策略]] – 时序策略开发、信号类型、出场与仓位管理
-- [[事件驱动回测]] – 原理、与向量化回测对比
-- [[双均线策略]] – 金叉死叉、变体与优化
-- [[多因子模型]] – 传统方法与 ML 演进、vnpy.alpha 实现
-- [[截面选股策略]] – 打分排名、指数增强与市场中性
-- [[预测信号绩效评估]] – Alphalens 指标与评价流程
-- [[自动化策略工厂]] – 7x24 自动研究流、Skill vs Harness 对比
-- [[指数增强]] – 跑赢基准的相对收益策略
-- [[市场中性]] – 对冲 Beta 的绝对收益策略
-- [[价格归一化]] – 解决前复权未来函数的方案
-- [[LightGBM]] – 轻量级梯度提升树
-- [[Lasso 回归]] – L1 正则化因子筛选
-- [[动态仓位控制]] – ATR 反比例调整
-- [[移动止损]] – 跟踪波动保护浮盈
-
-## 工具与平台
-- [[VeighNa]] – 核心量化平台（原 vnpy）
-- [[VeighNa Trader]] – 图形化回测/实盘界面
-- [[vnpy.alpha]] – 多因子模块结构说明
-- [[Claude Code]] – CLI 编程助手
-- [[Kilo Code]] – VS Code 多模型插件
-- [[Obsidian]] – 知识库管理前端
-- [[Git]] – 版本控制与提交规范
-- [[Hermes Agent]] – 自我进化的长期记忆 Agent
-- [[OpenClaw]] – Gateway-first 框架
-- [[vn-tools]] – 自动化回测命令行工具
-- [[VNAG 框架]] – VeighNa Agent 框架
-- [[Auto Researcher]] – 自动化因子挖掘
-- [[Alphalens]] – 因子绩效分析库
-- [[Optuna]] – 超参优化框架
-- [[BarGenerator]] – K线合成器
-- [[ArrayManager]] – 数据缓存与指标计算
-- [[SimNow 模拟交易|SimNow]] – 期货仿真平台
+## 实体与工具
+- [[VeighNa|entities/VeighNa]] – 量化交易平台
+- [[Obsidian|entities/Obsidian]] – 知识管理工具
+- [[Claude Code|entities/Claude_Code]] – 终端 Agent 工具
+- [[Kilo Code|entities/Kilo_Code]] – VS Code 多模型 Agent 插件
+- [[DeepSeek|entities/DeepSeek]] – 课程 LLM 提供商
+- [[SimNow|entities/SimNow]] – 期货仿真平台
+- [[Alphalens|entities/Alphalens]] – 因子绩效评估库
+- [[LightGBM|entities/LightGBM]] – 梯度提升树 ML 框架
+- [[Optuna|entities/Optuna]] – 超参数优化库
+- [[VNAG|entities/VNAG]] – VeighNa Agent 框架
+- [[Hermes Agent|entities/Hermes_Agent]] – Nous Research 自我进化 Agent
+- [[OpenClaw|entities/OpenClaw]] – TypeScript Agent Gateway
+- [[Substack|entities/Substack]] – 高质量长文灵感平台
+- [[Git|entities/Git]] – 版本控制系统
