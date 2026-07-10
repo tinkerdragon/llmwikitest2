@@ -1,37 +1,39 @@
 ---
 tags: [index]
-date: 2026-07-12
+date: 2026-07-24
 ---
+# Wiki Index
 
-# Wiki 索引
+## Sources
+- [[sources/course1_agent_harness|课程1：Agent Harness环境搭建]]: 介绍AI Harness、工具栈、环境配置与知识库分层。
+- [[sources/course2_ai_driven_learning|课程2：AI驱动的学习流程]]: AI辅助学习痛点、Prompt工程、幻觉应对、Harness约束。
+- [[sources/course3_cta_quant_research|课程3：CTA量化投研]]: 事件驱动回测、CTA策略模板、趋势信号、出场逻辑。
+- [[sources/course4_multifactor_quant_lab|课程4：多因子Quant Lab]]: vnpy.alpha多因子选股、ML模型、AlphaLab、因子挖掘。
+- [[sources/course5_automated_strategy_factory|课程5：自动化量化策略工厂]]: Hermes Agent、Harness Engineering、Skill vs Harness、自动化闭环。
 
-## 课程讲义
-- [[courses/course-1]] - AI Harness 环境搭建
-- [[courses/course-2]] - AI Agent 驱动的学习流程
-- [[courses/course-3]] - CTA 时序策略投研
-- [[courses/course-4]] - 多因子 Quant Lab
-- [[courses/course-5]] - 自动量化策略工厂
+## Concepts
+- [[AI Harness]]: 约束大模型的系统，包含工具、技能、知识。
+- [[LLM Wiki]]: 由LLM维护的结构化知识库。
+- [[Hermes Agent]]: Nous Research的Agent，强调自我进化与结构化记忆。
+- [[Agent Skill vs Harness]]: Skill的局限性 vs Harness的系统性。
+- [[CTA Strategy]]: 商品交易顾问策略，事件回测、趋势信号、移动止损。
+- [[Multifactor Stock Selection]]: 多因子截面选股，从单因子到ML。
+- [[Auto Researcher]]: 自动化因子挖掘工具。
+- [[VNAG]]: VeighNa Agent框架，双核工具。
+- [[Quant Research Workflow]]: 灵感→回测→报告的闭环与自动化。
 
-## 核心概念
-- [[concepts/AI-Harness]] - AI Harness 的定义、要素和实施
-- [[concepts/Agent-Memory]] - Agent 的多层记忆体系
-- [[concepts/LLM-Wiki]] - 大型语言模型维护的结构化知识库
-- [[concepts/Reflection]] - 反思机制与幻觉控制
-- [[concepts/Event-Driven-Backtesting]] - 事件驱动回测的原理与实现
-- [[concepts/CTA-Strategy-Development]] - CTA 策略模板与开发流程
-- [[concepts/Trend-Signals-and-Exits]] - 趋势信号、过滤和出场逻辑
-- [[concepts/Cross-sectional-Multi-factor]] - 截面多因子选股框架
-- [[concepts/Factors-and-Features]] - 因子定义、分类与计算
-- [[concepts/ML-Models-for-Quant]] - 机器学习在量化选股中的应用
-- [[concepts/Alphalens]] - 因子绩效评估工具
-- [[concepts/Skill-vs-Harness]] - 技能与全流程约束环境的对比
-- [[concepts/Auto-Researcher-and-Factory]] - 自动因子挖掘与策略工厂
+## Entities
+- [[陈晓优]]: 课程讲师，VeighNa创始人。
+- [[VeighNa]]: 量化交易平台。
+- [[vnpy]]: VeighNa底层Python框架。
+- [[Claude Code]]: 命令行AI编程工具。
+- [[Kilo Code]]: VS Code多模型AI插件。
+- [[Obsidian]]: Markdown知识管理软件。
+- [[Git]]: 版本控制工具。
+- [[DeepSeek]]: 国产大模型，课程使用V4-Pro。
+- [[LightGBM]]: 微软梯度提升树框架。
+- [[Substack]]: 高信噪比灵感平台。
 
-## 工具与平台
-- [[tools/VeighNa-Platform]] - VeighNa 量化平台
-- [[tools/Claude-Code]] - 命令行 Agent 工具
-- [[tools/Kilo-Code]] - VS Code 多模型 Agent 插件
-- [[tools/Obsidian-Git]] - Obsidian 知识库与 Git 版本管理
-- [[tools/vnpy-alpha]] - vnpy 多因子模块
-- [[tools/Hermes-Agent]] - 自我成长的 Agent 框架
-- [[tools/VNAG-Framework]] - VeighNa Agent 框架
+## Topics
+- [[Quantitative Trading]]: 量化交易概述（后续补充）。
+- [[Backtesting]]: 回测方法论（事件驱动vs向量化）。
