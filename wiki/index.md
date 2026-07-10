@@ -10,6 +10,51 @@ date: 2026-07-24
 - [[sources/course3_cta_quant_research|课程3：CTA量化投研]]: 事件驱动回测、CTA策略模板、趋势信号、出场逻辑。
 - [[sources/course4_multifactor_quant_lab|课程4：多因子Quant Lab]]: vnpy.alpha多因子选股、ML模型、AlphaLab、因子挖掘。
 - [[sources/course5_automated_strategy_factory|课程5：自动化量化策略工厂]]: Hermes Agent、Harness Engineering、Skill vs Harness、自动化闭环。
+- [[sources/TSA_Lecture1_Characteristics|Lecture 1: Characteristics of TS]]: 时间序列基础，白噪声、线性滤波、随机游走。
+- [[sources/TSA_Lecture2_Dependence|Lecture 2: Dependence & Stationarity]]: 自协方差、平稳性、高斯过程。
+- [[sources/TSA_Lecture3_Regression|Lecture 3: Linear Regression & Prediction]]: 回归预测、时滞变量、时间序列交叉验证。
+- [[sources/TSA_Lecture4_Smoothing|Lecture 4: Regularization & Smoothing]]: 岭回归、Lasso、HP滤波、ℓ₁趋势滤波。
+- [[sources/TSA_Lecture5_Spectral|Lecture 5: Spectral Analysis]]: 周期图、DFT、谱密度。
+- [[sources/TSA_Lecture6_ARIMA|Lecture 6: ARIMA Models]]: ARMA、差分、SARIMA、预测。
+- [[sources/TSA_Lecture7_ETS|Lecture 7: Exponential Smoothing]]: SES、Holt‑Winters、ETS状态空间。
+- [[sources/TSA_Lecture8_Advanced|Lecture 8: Advanced Topics]]: Theta、Prophet、DeepAR、集成、校准。
+- [[sources/PYLIBS_StockData|StockData]]: 股票数据获取（Tushare/Yahoo）。
+- [[sources/PYLIBS_StockAnalysis|StockAnalysis]]: 技术分析+蜡烛图形态+Dash图表。
+- [[sources/PYLIBS_ZigZag|ZigZag]]: 峰谷识别、支撑/阻力线。
+- [[sources/PYLIBS_test_strategy|TestStrategy]]: SMA交叉回测策略（Backtrader）。
+- [[sources/PYLIBS_sudoku|SudokuSolver]]: 数独工具（未完成）。
+- [[sources/PYLIBS_testfile|Monte Carlo + GARCH]]: GARCH拟合+布朗运动模拟。
+- [[sources/PYLIBS_StockTradingEnv|StockTradingEnv]]: OpenAI Gym交易环境。
+- [[sources/PYLIBS_sentiment_strategy|SentimentStrategy]]: FinBERT+Alpaca情绪策略回测。
+- [[sources/PYLIBS_SIR|SIRV‑A Model]]: SIR+抗生素模拟（Streamlit）。
+- [[sources/PYLIBS_SERIV|SEITR MCMC]]: SEITR模型贝叶斯MCMC（PyMC）。
+- [[sources/PYLIBS_resistance_app|Resistance App]]: 压力位/支撑位检测（Streamlit）。
+- [[sources/PYLIBS_PLOTTING|StockPlots]]: 独立K线图Plotly封装。
+- [[sources/PYLIBS_plotAdjuster|DynamicPlotlyGraph]]: 可复用Dash图表包装。
+- [[sources/PYLIBS_parallel|Parallel Utility]]: 多进程参数扫描。
+- [[sources/PYLIBS_ohlc|OHLC Objects]]: 自定义指标数据类。
+- [[sources/PYLIBS_num_sys|NumberSystemTool]]: 进制转换（未完成）。
+- [[sources/PYLIBS_LineWrapper|LineWrapper]]: 图表画线辅助。
+- [[sources/PYLIBS_finbert_utils|FinBERT Utilities]]: 金融新闻情感分析。
+- [[sources/PYLIBS_ds_utils|ds_utils]]: 机器学习预处理/建模工具。
+- [[sources/PYLIBS_modelTrainer|modelTrainer]]: 空文件（占位）。
+- [[sources/PYLIBS_BBB|BBB Backtest]]: 看涨突破回测（Backtrader）。
+- [[sources/PYLIBS_BBB_dask|BBB Dask]]: 同上Dask并行版。
+- [[sources/PYLIBS_BBB_concurrent|BBB Concurrent]]: 同上concurrent.futures版。
+- [[sources/PYLIBS_ai_cn_chess|AI Chinese Chess]]: 空文件。
+- [[sources/PYLIBS_crs_product_vis|Cross Product Viz]]: 向量叉乘3D可视化。
+- [[sources/code_setup|Setup Script]]: 环境安装脚本。
+- [[sources/code_RichardKDJ|Richard KDJ Backend]]: KDJ多周期选股后端。
+- [[sources/code_richard_kdj_app|Richard KDJ Streamlit]]: 前端界面。
+- [[sources/code_findFractions|findFractions]]: 简化分数生成器。
+- [[sources/code_cfs_test|YOLO Core ML]]: 网络摄像头物体检测。
+- [[sources/code_ascii_name|Snake Eyes Simulation]]: 色子模拟概率游戏。
+- [[sources/code_app_circle|Apollonius Circle]]: 阿波罗尼奥斯圆覆盖图。
+- [[sources/code_app2_circle|Line Plotter]]: 直线方程绘图。
+- [[sources/cert_letter_IGCSE|IGCSE equivalency letter]]: 在读证明。
+- [[sources/cert_grade10_report|Grade 10 Report]]: 成绩单与评语。
+- [[sources/cert_JasonJohnsonCV|Dr. Jason Johnson CV]]: 外部简历。
+- [[sources/math_Algebra_FurtherAlgebra|Algebra Workbook]]: 代数练习题。
 
 ## Concepts
 - [[AI Harness]]: 约束大模型的系统，包含工具、技能、知识。
@@ -21,6 +66,40 @@ date: 2026-07-24
 - [[Auto Researcher]]: 自动化因子挖掘工具。
 - [[VNAG]]: VeighNa Agent框架，双核工具。
 - [[Quant Research Workflow]]: 灵感→回测→报告的闭环与自动化。
+- [[Stationarity]]: 时间序列平稳性（弱/强）。
+- [[Auto‑covariance]]: 自协方差函数。
+- [[Gaussian Process]]: 高斯过程。
+- [[White Noise]]: 白噪声序列，方差恒定。
+- [[Linear Filter]]: 线性滤波/移动平均。
+- [[Random Walk]]: 随机游走（ARIMA(0,1,0)）。
+- [[STL Decomposition]]: 季节‑趋势分解。
+- [[Time Series Cross‑Validation]]: 时间序列交叉验证。
+- [[Lagged Predictors]]: 滞后预测变量。
+- [[Trailing Window]]: 滚动窗口训练。
+- [[Ridge Regression]]: 岭回归（ℓ₂正则化）。
+- [[Lasso]]: Lasso（ℓ₁正则化）。
+- [[Smoothing]]: 平滑方法总称。
+- [[HP Filter]]: Hodrick‑Prescott滤波器。
+- [[Trend Filter]]: ℓ₁趋势滤波，分段线性拟合。
+- [[Additive Models]]: 可加模型。
+- [[Spectral Analysis]]: 谱分析（频率域）。
+- [[Periodogram]]: 周期图。
+- [[Discrete Fourier Transform]]: 离散傅里叶变换。
+- [[Spectral Density]]: 谱密度函数。
+- [[ARIMA]]: 自回归积分滑动平均模型。
+- [[SARIMA]]: 季节性ARIMA。
+- [[Causality (Time Series)]]: ARMA因果性。
+- [[Invertibility (Time Series)]]: ARMA可逆性。
+- [[Exponential Smoothing]]: 指数平滑。
+- [[Holt‑Winters]]: 霍尔特‑温特斯季节模型。
+- [[ETS Models]]: ETS(误差,趋势,季节)分类。
+- [[State Space]]: 状态空间模型。
+- [[Theta Model]]: Theta方法。
+- [[Prophet Model]]: Facebook Prophet。
+- [[DeepAR]]: 深度自回归概率预测。
+- [[Forecast Ensembling]]: 预测集成（平均/堆叠/在线学习）。
+- [[Calibration (Forecasting)]]: 预测校准（PIT/分位数跟踪）。
+- [[Quantile Tracking]]: 在线分位数调整算法。
 
 ## Entities
 - [[陈晓优]]: 课程讲师，VeighNa创始人。
@@ -30,10 +109,28 @@ date: 2026-07-24
 - [[Kilo Code]]: VS Code多模型AI插件。
 - [[Obsidian]]: Markdown知识管理软件。
 - [[Git]]: 版本控制工具。
-- [[DeepSeek]]: 国产大模型，课程使用V4-Pro。
+- [[DeepSeek]]: 国产大模型（课程用V4‑Pro）。
 - [[LightGBM]]: 微软梯度提升树框架。
 - [[Substack]]: 高信噪比灵感平台。
+- [[Plotly]]: 交互式图表库。
+- [[Dash]]: Plotly的Web应用框架。
+- [[Streamlit]]: 数据应用快速开发框架。
+- [[Backtrader]]: Python回测引擎。
+- [[Tushare]]: 中国金融数据API。
+- [[YFinance]]: Yahoo Finance数据接口。
+- [[BaoStock]]: 中国股票数据（baostock）。
+- [[AkShare]]: 开源金融数据接口。
+- [[FinBERT]]: 金融情感分析模型。
+- [[Alpaca Markets]]: 美股交易与新闻API。
+- [[GARCH]]: 波动率建模库（arch）。
+- [[OpenAI Gym]]: 强化学习环境工具。
+- [[Multiprocessing]]: Python多进程工具。
+- [[Dask]]: 并行计算库。
+- [[YOLO]]: 实时目标检测模型。
+- [[PyMC]]: 贝叶斯概率编程库。
+- [[VeighNa_supplements]]: VeighNa生态扩展工具页。
 
 ## Topics
 - [[Quantitative Trading]]: 量化交易概述（后续补充）。
 - [[Backtesting]]: 回测方法论（事件驱动vs向量化）。
+- [[Time Series Analysis]]: 时间序列分析方法合集。
